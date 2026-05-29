@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coverwisepython"
+version = "0.1.0"
+description = "Starter Python workspace for CoverWisePython"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "CoverWise" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
